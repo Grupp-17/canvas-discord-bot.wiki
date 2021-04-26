@@ -1,1 +1,1 @@
-List of commands and their function.
+List of commands and their functionality.
