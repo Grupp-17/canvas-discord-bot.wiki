@@ -8,6 +8,8 @@ _(Prefix)courses_'s purpose is to give the user an overview of the users current
 
 Scenario Outline: See available courses
 Given I have written command _(prefix)courses_
+***
+
 When I enter
 Then the result should be the bot responding with a message containing all current courses/available courses for the user
 
