@@ -18,5 +18,14 @@ _(Prefix)subscribe_'s purpose is give the user an option to be notified every ti
 Scenario Outline: Getting notified when a teacher makes an announcement on Canvas
 Given I have subscribed to a course
 When an announcement gets made on Canvas
-Then the result should be the bot posting a message with the announcement in the given Discord chat 
-.unsubcribe
+Then the result should be the bot posting a message with the announcement in the given Discord text chat 
+
+
+Feature: (prefix)unsubcribe
+
+_(Prefix)unsubscribe_'s purpose is to give the user an option to undo a subscription to a course. 
+
+Scenario Outline: Getting rid of notifications from a course
+Given I have unsubscribed from a course
+When an announcement gets made on Canvas
+Then the result should be that the bot does not post a message with the announcement in the previous given Discord text chat
