@@ -8,7 +8,7 @@ How the commands are supposed to work
 
 _(Prefix)courses_'s purpose is to give the user an overview of the users current courses/available courses.
 
-Scenario Outline: See available courses
+Scenario Outline: See available courses  
 Given I have written command _(prefix)courses_   
 When I enter  
 Then the result should be the bot responding with a message containing all current courses/available courses for the user
@@ -20,9 +20,9 @@ Then the result should be the bot responding with a message containing all curre
 
 _(Prefix)subscribe_'s purpose is give the user an option to be notified every time a teacher (someone?) makes an announcement on Canvas.
 
-Scenario Outline: Getting notified when a teacher makes an announcement on Canvas
-Given I have subscribed to a course
-When an announcement gets made on Canvas
+Scenario Outline: Getting notified when a teacher makes an announcement on Canvas   
+Given I have subscribed to a course   
+When an announcement gets made on Canvas    
 Then the result should be the bot posting a message with the announcement in the given Discord text chat 
 
 
@@ -32,7 +32,7 @@ Then the result should be the bot posting a message with the announcement in the
 
 _(Prefix)unsubscribe_'s purpose is to give the user an option to undo a subscription to a course. 
 
-Scenario Outline: Getting rid of notifications from a course
-Given I have unsubscribed from a course
-When an announcement gets made on Canvas
-Then the result should be that the bot does not post a message with the announcement in the previous given Discord text chat
+Scenario Outline: Getting rid of notifications from a course    
+Given I have unsubscribed from a course   
+When an announcement gets made on Canvas   
+Then the result should be that the bot does not post a message with the announcement in the previous given Discord text chat    
