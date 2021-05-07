@@ -10,7 +10,7 @@ _(Prefix)courses_'s purpose is to give the user an overview of the users current
 
 Scenario Outline: See available courses  
 Given I have written command _(prefix)courses_   
-When I enter  
+When I enter
 Then the result should be the bot responding with a message containing all current courses/available courses for the user
 
 
@@ -18,9 +18,9 @@ Then the result should be the bot responding with a message containing all curre
 
 **Feature: (prefix)subscribe**
 
-_(Prefix)subscribe_'s purpose is give the user an option to be notified every time a teacher (someone?) makes an announcement on Canvas.
+_(Prefix)subscribe_'s purpose is to give the user an option to be notified every time someone makes an announcement on Canvas.
 
-Scenario Outline: Getting notified when a teacher makes an announcement on Canvas   
+Scenario Outline: Getting notified when someone makes an announcement on Canvas   
 Given I have subscribed to a course   
 When an announcement gets made on Canvas    
 Then the result should be the bot posting a message with the announcement in the given Discord text chat 
