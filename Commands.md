@@ -47,3 +47,14 @@ Scenario Outline: Wanting to know today's schedule
 Given I have written the command _(prefix)today_
 When I enter
 Then the result should be that the bot delivers a message listing todays courses, including what time and with what teacher
+
+
+
+**Planned feature: (Prefix)assignments**
+
+_(Prefix)assignments purpose is to give the user an overview of all current assignments.
+
+Scenario outline: Wanting to know current assignments
+Given I have written the command _(prefix)assignments_   
+When I enter   
+Then the result should be that the bot delivers a message listing current assignments, including the related course and the deadline for each assignment
