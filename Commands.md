@@ -41,7 +41,7 @@ Then the result should be that the bot does not post a message with the announce
 
 **Planned feature: (Prefix)today**
 
-_(Prefix)today's_ purpose is to show what courses the user has for the current day, including what time.
+_(Prefix)today's_ purpose is to show what courses the user has for the current day, including what time and whit what teacher.
 
 Scenario Outline: Wanting to know today's schedule
 Given I have written the command _(prefix)today_
