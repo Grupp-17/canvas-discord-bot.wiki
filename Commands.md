@@ -38,4 +38,4 @@ When an announcement gets made on Canvas
 Then the result should be that the bot does not post a message with the announcement in the previous given Discord text chat    
 
 
-**Planned feature: **
+**Planned feature: Today's courses**
