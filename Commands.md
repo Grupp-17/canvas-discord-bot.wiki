@@ -9,7 +9,7 @@ How the commands are supposed to work
 _(Prefix)courses_'s purpose is to give the user an overview of the users current courses/available courses.
 
 Scenario Outline: See available courses  
-Given I have written command _(prefix)courses_   
+Given I have written command _(prefix)courses_.    
 When I enter
 Then the result should be the bot responding with a message containing all current courses/available courses for the user
 
@@ -38,4 +38,11 @@ When an announcement gets made on Canvas
 Then the result should be that the bot does not post a message with the announcement in the previous given Discord text chat    
 
 
-**Planned feature: Today's courses**
+**Planned feature: (Prefix)today**
+
+_(Prefix)today's_ purpose is to show what courses the user has for the current day, including what time.
+
+Scenario Outline: Wanting to know today's schedule
+Given I have written the command _(prefix)today_
+When I enter
+Then the result should be that the bot delivers a message listing todays courses, including what time and with what teacher
