@@ -2,7 +2,7 @@ List of commands and their functionality.
 
 How the commands are supposed to work
 
-# Features
+## Features
 
 **Feature: (prefix)courses**
 
@@ -37,7 +37,7 @@ Given I have unsubscribed from a course
 When an announcement gets made on Canvas   
 Then the result should be that the bot does not post a message with the announcement in the previous given Discord text chat    
 
-# Planned features
+## Planned features
 
 **Planned feature: (Prefix)today**
 
